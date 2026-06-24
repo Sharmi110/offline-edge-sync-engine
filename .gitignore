@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+
+# VS Code
+.vscode/
+
+# Node.js
+node_modules/
+
+# Docker logs
+*.log
+
+# Windows files
+Thumbs.db
+
+# Mac files
+.DS_Store

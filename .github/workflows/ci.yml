@@ -1,0 +1,22 @@
+name: Offline Edge Sync CI
+
+on:
+  push:
+    branches:
+      - main
+      - develop
+      - backend-dev
+      - frontend-dev
+      - devops-dev
+      - ai-dev
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Display Message
+        run: echo "CI Pipeline Running Successfully!"
