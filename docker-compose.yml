@@ -20,3 +20,9 @@ services:
     build: ./edge-agent
     depends_on:
       - backend
+
+  toxiproxy:
+    image: shopify/toxiproxy
+    ports:
+      - "8474:8474"
+      - "8666:8666"
